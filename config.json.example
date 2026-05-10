@@ -1,0 +1,10 @@
+{
+  "scan_path": "/home/user",
+  "output_file": "/home/user/.media_files",
+  "interval_ms": 10000,
+  "extensions": {
+    "audio": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a", ".opus"],
+    "video": [".mp4", ".mkv", ".avi", ".mov", ".webm", ".mpg", ".mpeg"],
+    "images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp", ".svg"]
+  }
+}
